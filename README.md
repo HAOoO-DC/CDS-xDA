@@ -16,11 +16,6 @@ The released code covers the main learning components of CDS-xDA, including cros
 
 ## Highlights
 
-- Cross-domain segmentation across heterogeneous anatomical structures
-- Semi-supervised and unsupervised adaptation settings
-- Joint segmentation, representation alignment, and conditional diffusion
-- Multi-GPU training with visible training, validation, inference, and sampling progress
-
 - We propose CDS-xDA to investigate whether labeled source images can support target domain segmentation when target annotations are limited or unavailable and the source and target domains represent different anatomical structures.
 - We design PDMG to progressively construct intermediate samples across heterogeneous domains and DCCE to maintain separate domain-specific normalization paths. Complementary instance-level imitation and intra-class feature alignment, together with PLFC, improve cross-domain representation learning and target supervision.
 - A multicenter cardiac CT dataset, ELLSeg, is constructed and combined with four public datasets to establish four heterogeneous domain adaptation tasks. These tasks provide a broad evaluation across different segmentation targets and imaging conditions, supporting the feasibility of CDS-xDA.
