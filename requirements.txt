@@ -1,0 +1,4 @@
+# Python >= 3.10 is required by the source-code type annotations.
+numpy>=1.24
+torch>=2.3
+tqdm>=4.66
