@@ -29,22 +29,22 @@ The released code covers the main learning components of CDS-xDA, including cros
 │   │   └── plfc.py          # Pseudo-label filtering and caching
 │   ├── data/
 │   │   ├── augmentation.py  # Online augmentation
-│   │   ├── myDataset.py     # Dataset base class
-│   │   └── preprocessing.py # Image and label preprocessing
+│   │   ├── myDataset.py    
+│   │   └── preprocessing.py 
 │   ├── losses/
 │   │   ├── cicfca.py        # Feature-level alignment
-│   │   └── ciica.py         # Segmentation and instance-level objectives
+│   │   └── ciica.py         # Instance-level alignment
 │   ├── models/
 │   │   ├── dcce.py          # Cross-domain conditional encoder
 │   │   ├── diffusion.py     # Diffusion training and sampling
 │   │   ├── network.py       # Cross-domain diffusion model
-│   │   └── normalization.py # Domain-specific normalization
+│   │   └── normalization.py 
 │   ├── utils/
-│   │   └── schedules.py     # Optimization schedules
-│   ├── method.py            # Joint CDS-xDA objective
-│   └── settings.py          # Method settings
-├── train.py                 # CDS-SSDA and CDS-UDA training
-├── infer.py                 # Target-domain inference
+│   │   └── schedules.py     
+│   ├── method.py            
+│   └── settings.py          
+├── train.py               
+├── infer.py                 
 ├── requirements.txt
 └── README.md
 ```
